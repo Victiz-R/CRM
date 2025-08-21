@@ -1,4 +1,4 @@
-<!index.html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8" />
@@ -88,7 +88,7 @@
           <p class="text-sm text-slate-500">Visão geral das atividades</p>
         </div>
         <div class="flex items-center gap-2">
-          <input id="globalSearch" type="search" placeholder="Buscar clientes, eventos, arquivos…" class="w-full md:w-80 rounded-xl border border-slate-200 px-4 py-2.5 text-sm focus:ring-4 focus:ring-brand-blue/20 focus:outline-none" />
+          <input id="globalSearch" type="search" placeholder="Buscar clientes, eventos, arquivos…" class="w-full md:w-80 rounded-xl border border-slate-200 px-4 py-2.5 text-sm focus:ring-4 focus:ring-brand-blue/20 focus:outline-none text-white" />
           <button id="quickAdd" class="px-4 py-2.5 rounded-xl bg-brand-green text-white text-sm font-medium shadow-soft hover:opacity-95">+ Novo Cliente</button>
         </div>
       </div>
@@ -147,7 +147,7 @@
         <div class="flex items-center justify-between flex-wrap gap-2">
           <h3 class="font-semibold text-lg">Gestão de Clientes</h3>
           <div class="flex items-center gap-2">
-            <input id="clientSearch" type="search" placeholder="Buscar por nome, empresa, tag…" class="w-64 rounded-xl border border-slate-200 px-3 py-2 text-sm focus:ring-4 focus:ring-brand-blue/20 focus:outline-none" />
+            <input id="clientSearch" type="search" placeholder="Buscar por nome, empresa, tag…" class="w-64 rounded-xl border border-slate-200 px-3 py-2 text-sm focus:ring-4 focus:ring-brand-blue/20 focus:outline-none text-white" />
             <button id="addClientBtn" class="px-3 py-2 rounded-xl bg-brand-blue text-white text-sm font-medium shadow-soft hover:opacity-95">+ Adicionar</button>
           </div>
         </div>
@@ -157,12 +157,12 @@
             <h4 class="font-semibold">Formulário</h4>
             <input name="id" type="hidden" />
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
-              <div><label class="text-xs text-slate-500">Nome</label><input required name="name" class="w-full mt-1 rounded-xl border border-slate-200 px-3 py-2" /></div>
-              <div><label class="text-xs text-slate-500">Empresa</label><input name="company" class="w-full mt-1 rounded-xl border border-slate-200 px-3 py-2" /></div>
-              <div><label class="text-xs text-slate-500">E-mail</label><input type="email" name="email" class="w-full mt-1 rounded-xl border border-slate-200 px-3 py-2" /></div>
-              <div><label class="text-xs text-slate-500">Telefone</label><input name="phone" class="w-full mt-1 rounded-xl border border-slate-200 px-3 py-2" /></div>
-              <div class="md:col-span-2"><label class="text-xs text-slate-500">Tags (separe por vírgula)</label><input name="tags" class="w-full mt-1 rounded-xl border border-slate-200 px-3 py-2" placeholder="vip, potencial, suporte" /></div>
-              <div class="md:col-span-2"><label class="text-xs text-slate-500">Notas</label><textarea name="notes" rows="3" class="w-full mt-1 rounded-xl border border-slate-200 px-3 py-2"></textarea></div>
+              <div><label class="text-xs text-slate-500">Nome</label><input required name="name" class="w-full mt-1 rounded-xl border border-slate-200 px-3 py-2 text-white"/></div>
+              <div><label class="text-xs text-slate-500">Empresa</label><input name="company" class="w-full mt-1 rounded-xl border border-slate-200 px-3 py-2 text-white" /></div>
+              <div><label class="text-xs text-slate-500">E-mail</label><input type="email" name="email" class="w-full mt-1 rounded-xl border border-slate-200 px-3 py-2 text-white" /></div>
+              <div><label class="text-xs text-slate-500">Telefone</label><input name="phone" class="w-full mt-1 rounded-xl border border-slate-200 px-3 py-2 text-white" /></div>
+              <div class="md:col-span-2"><label class="text-xs text-slate-500">Tags (separe por vírgula)</label><input name="tags" class="w-full mt-1 rounded-xl border border-slate-200 px-3 py-2 text-white" placeholder="vip, potencial, suporte" /></div>
+              <div class="md:col-span-2"><label class="text-xs text-slate-500">Notas</label><textarea name="notes" rows="3" class="w-full mt-1 rounded-xl border border-slate-200 px-3 py-2 text-white"></textarea></div>
             </div>
             <div class="flex items-center gap-2 pt-2">
               <button class="px-3 py-2 rounded-xl bg-brand-green text-white text-sm font-medium hover:opacity-95">Salvar</button>
